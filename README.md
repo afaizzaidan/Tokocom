@@ -4,7 +4,7 @@ TokoCom adalah aplikasi web kasir (point of sale) untuk toko komputer, dibuat de
 
 ## Pembuat
 
-Aplikasi ini dibuat dan dikembangkan oleh Ahmad Faiz Zaidan.
+Aplikasi ini dibuat dan dikembangkan oleh afaizzaidan (Ahmad Faiz Zaidan).
 
 ## Fitur
 
